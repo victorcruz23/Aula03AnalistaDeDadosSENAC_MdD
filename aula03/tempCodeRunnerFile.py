@@ -1,0 +1,1 @@
+array_plan_custos = np.sum(["planilha_moveis.csv"])
